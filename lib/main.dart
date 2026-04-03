@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'page/home_page.dart';
+import 'page/dashboard_page.dart';
 void main() {
   runApp(const MyApp());
 }
@@ -49,10 +49,13 @@ class _MyAppState extends State<MyApp> {
         brightness: Brightness.dark,
       ),
       
-          home: const HomePage(), 
+      //    home: const HomePage(), 
       
 
-     
+      home: DashboardPage(
+        cambiarTema: _cambiarTema, 
+        esModoOscuro: _themeMode == ThemeMode.dark,
+      ),
     );
   }
 }
